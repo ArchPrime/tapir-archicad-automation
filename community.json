@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T03:26:17Z",
+ "generatedAt": "2026-12-01T03:33:18Z",
  "months": [
   {
    "month": "2022-07",
@@ -209,14 +209,18 @@
   {
    "month": "2026-10",
    "commits": 227
+  },
+  {
+   "month": "2026-11",
+   "commits": 67
   }
  ],
  "totals": {
   "commits": 1254,
-  "discordMembers": 714,
+  "discordMembers": 715,
   "discordMembersChange": {
-   "diff": 70,
-   "days": 22
+   "diff": 71,
+   "days": 23
   },
   "participants": 34
  },
@@ -474,6 +478,10 @@
   {
    "date": "2026-11-30",
    "members": 714
+  },
+  {
+   "date": "2026-12-01",
+   "members": 715
   }
  ]
 }
