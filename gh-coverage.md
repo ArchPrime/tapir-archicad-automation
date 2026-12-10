@@ -34,7 +34,7 @@ Parameters of the 746 used commands: 🟢 713 every parameter has an input, 🟡
 | Script UI Commands | 100 % | 2 | 2 |  |  |  |  |  |  | 2 |  |  |
 | Developer Commands | 0 % | 0 |  |  |  |  |  |  | 1 |  |  |  |
 
-Updated 2026-12-10 11:46 UTC.
+Updated 2026-12-10 12:52 UTC.
 
 | | Status |
 |---|---|
